@@ -16,10 +16,15 @@ Un étudiant a droit à l'APL, à la bourse, à la prime d'activité ou à un pr
 - **0,41 € par dossier complet**, avec un business model B2B payé par les écoles
 
 ### [Festival de Cannes 1946-2026](https://github.com/ymaaref-ops/Cannes-Movies) · 80 ans de sélections passées au crible
-*Projet de groupe MSc, 5 personnes · [site en ligne](https://cannes-movies.streamlit.app)*
-Python, scraping, pandas, classification par IA, Streamlit
+*Projet de groupe MSc, 5 personnes · [site en ligne](https://cannes-movies.streamlit.app) · [rapport](https://github.com/ymaaref-ops/Cannes-Movies/tree/main/rapport)*
+Python, scraping (requests, BeautifulSoup), pandas, classification par IA, Streamlit
 
-Scraping complet de la rétrospective du site officiel : 7 128 films, 4 826 réalisateurs et 97 Palmes d'or, nettoyés puis analysés par nationalité, section et genre. Le genre n'existe pas sur le site : **il est déduit du synopsis par une IA** (3 699 films, 92 % classés pour 0,11 $), avec une règle de doute pour ne jamais attribuer un genre au hasard. Les résultats sont publiés dans un site Streamlit testé automatiquement (globe des Palmes d'or, course des nationalités, genres depuis 1990).
+Comment la sélection de Cannes a-t-elle évolué en 80 ans ? Scraping complet de la rétrospective du site officiel (7 128 films, 4 826 réalisateurs, 97 Palmes d'or), nettoyage, puis analyse par nationalité, section et genre.
+
+- **Genres déduits des synopsis par une IA** : 3 699 films envoyés, 92 % classés pour 0,11 $, avec une règle de doute qui laisse sans genre les films trop ambigus plutôt que de les classer au hasard
+- **Une chaîne reproductible** : chaque étape a son cache et se relance sans rien retélécharger ni repayer
+- **Des résultats nuancés** : la France pèse 50 % des films dans les années 1970, mais 23 % sans ses sections réservées ; le documentaire passe de 4 à 18 films sur 100 depuis 1990
+- **Un site Streamlit** de 6 pages (globe des Palmes d'or, course des nationalités, genres), vérifié par 27 tests automatiques
 
 ### [Jets privés et CO₂](https://github.com/nRebyffe/jets-prives-co2) · une semaine de vols européens passée au crible
 *Projet personnel*
