@@ -22,7 +22,7 @@ Python, scraping (requests, BeautifulSoup), pandas, classification par IA, Strea
 Comment la sélection de Cannes a-t-elle évolué en 80 ans ? Scraping complet de la rétrospective du site officiel (7 128 films, 4 826 réalisateurs, 97 Palmes d'or), nettoyage, puis analyse par nationalité, section et genre.
 
 - **Genres déduits des synopsis par une IA** : 3 699 films envoyés, 92 % classés pour 0,11 $, avec une règle de doute qui laisse sans genre les films trop ambigus plutôt que de les classer au hasard
-- **Une chaîne reproductible** : chaque étape a son cache et se relance sans rien retélécharger ni repayer
+- **Une chaîne reproductible** : le scraping et l'IA ont leur cache, tout se relance sans retélécharger ni repayer, et le nettoyage redonne exactement les mêmes fichiers
 - **Des résultats nuancés** : la France pèse 50 % des films dans les années 1970, mais 23 % sans ses sections réservées ; le documentaire passe de 4 à 18 films sur 100 depuis 1990
 - **Un site Streamlit** de 6 pages (globe des Palmes d'or, course des nationalités, genres), vérifié par 27 tests automatiques
 
